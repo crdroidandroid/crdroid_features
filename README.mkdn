@@ -1,7 +1,7 @@
 ![alt text][logo]
 
   [logo]:https://crdroid.net/img/logo.png ""
-* Below features are as of 02 October, 2026 in the crDroid Android source.
+* Below features are as of 12 November, 2026 in the crDroid Android source.
 * Few of them are specific to certain devices - e.g. button settings, fingerprint vibration toggle, etc.
 
 Translations
@@ -11,7 +11,7 @@ You can contribute to the ROM by submitting translations with few easy clicks
 
 General
 ----------
-* Always latest Android 17.x
+* Always latest Android 17 SPL available in AOSP
 * crDroid Settings - Our own chamber of secrets with below customization settings
 * OTA for officially supported devices
 * crDroid Home - Revamped and customized launcher with Google Now integration
@@ -22,8 +22,10 @@ Status Bar
 ----------
 * Icons
   * Status Bar icons toggle
+  * Dynamic Bar
   * Clock style
   * Clock & date customization
+  * Clock background chip
   * Network Traffic monitor and customization
   * BT battery status toggle
   * Wifi standard info
@@ -32,16 +34,20 @@ Status Bar
   * Media projection privacy indicator toggle
   * Colored icons
   * Show notifications count
+* Carrier Label
+  * Location shown toggle
+  * Custom carrier label
 * Logo
   * Logo toggle
   * Logo position
   * Logo style
 * Battery customization
   * Battery style and percentage customization
+  * Battery percentage toggle
   * Battery bar customization
 * Gestures
   * Tap to sleep toggle
-  * Brightness control
+  * Brightness control + separate lockscreen toggle
   * Quick pulldown
 * Extra padding
   * Start padding
@@ -55,23 +61,29 @@ Quick Settings
   * QS on lock screen access toggle
 * Brightness slider
   * When to show
+  * Slider mode
   * Brightness slider shape
   * Position
   * Haptic feedback
   * Auto birghtness toggle
+  * Ringer mode icon toggle
 * Tiles layout
+  * QS Panel style
   * QS tiles shape
+  * QS tile animation
   * Columns and rows customization
   * Haptic feedback toggle
 * Footer
   * Data usage toggle
+  * Edit tiles icon toggle
+  * Power menu shortcut toggle
+  * Settings shortcut toggle
 
 Lock Screen
 ----------
 * Clock
-  * Clock font style
+  * Custom clock styles
 * Interface
-  * Carrier name toggle
   * Pulse Vizualizer
   * Media cover art
   * Battery info toggle
@@ -85,9 +97,6 @@ Lock Screen
   * Humidity info toggle
 * Gestures
   * Tap to sleep toggle
-  * UDFPS icon picker
-  * UDFPS custom animation
-  * Screen off UDFPS toggle
   * Fingerprint authentication vibration toggle
   * Fingerprint error vibration toggle
   * Ripple effect
@@ -99,7 +108,7 @@ Buttons
 * Extras
   * Click to partial screenshot toggle
 * Power button
-  * Actions
+  * Power menu options
     * Screenshot toggle
     * On-The-Go mode toggle
     * Airplane toggle
@@ -112,7 +121,7 @@ Buttons
     * Secured lockscreen toggle
   * End call with power button
   * Long press power button for torch
-  * Automatically turn torch off
+    * Automatically turn torch off
 * Volume buttons
   * Wake device
   * Answer call
@@ -124,8 +133,8 @@ User Interface
 ----------
 * Ambient display
   * Wake screen for notifications
-  * Always show time and info (AOD)
-  * Display schedule
+  * Always-on Display
+    * Display schedule
   * Always show when charging
   * Tilt
   * Pickup
@@ -136,9 +145,10 @@ User Interface
 * Ambient wallpaper toggle
 * Music ticker
 * Edge light
-* Charging animation
-* Full screen apps
-* Screen off animation
+* Shade style
+* Gradients customization
+* Font styles
+* System emoji
 * Monet settings
   * Theme styles
   * Color source
@@ -148,13 +158,22 @@ User Interface
   * Chroma factor
   * Whole palette
   * Tint backgronud
-* Font styles
-* Icon shape
+* Themes
+  * Signal Icons
+  * WiFi Icons
+  * Charging Animation
+  * Back Gesture
+  * Battery Style
+* Settings style
+* Full screen apps
+* Screen off animation
+* Smart Pixels
 
 Notifications
 ----------
 * Alert slider notifications (device specific)
 * Noisy notifications toggle
+* Translucent notifications
 * Squiggle animation toggle
 * Force stop button toggle
 * Show clipboard overlay toggle
@@ -165,8 +184,8 @@ Notifications
   * Timeout interval customization
 * Flashlight
   * Blink flashlight on incoming call toggle
-  * Ignore DND
-  * Custom blink rate
+    * Ignore DND
+    * Custom blink rate
 
 Sound
 ----------
@@ -183,14 +202,19 @@ Sound
 
 Misc
 ----------
+* Play Integrity Fix
+  * Fetch Pixel Fingerprint
+  * Spoof Google Photos
+  * In-depth fingerprint customization
+  * Spoof ROM signature
+* TrickyStore
+  * Import keybox
+  * Manage target apps and import
+  * Set verification mode
+  * Set SPL
+* Game spoofing
+  * Individual self-serve spoofing via build prop fields
 * Game space
-* Google Play Integrity spoof toggle
-* Autofix VBMeta detection
-* Keybox attestation override
-* Disable forcing strong integrity toggle
-* Unlock higher FPS in game toggle
-* Unlimited Google photos toggle
-* Netflix spoof (used for HDR)
 * Allow app downgrade toggle
 * Sidebar
 * Three finger swipe action
